@@ -55,7 +55,7 @@
 - [Vega task35 rework](vega-task35-rework.md) — Task 35 = P_Altair_Batch3_00035, SuperAnnotate item 208607991, "Journalism Editorial Database Round Trip (Google Sheets -> MySQL -> CSV)". Master: C:\Users\xyzc
 - [Vega atr pilot instructions](vega-atr-pilot-instructions.md) — BREAKING CHANGE for Vega/Altair work (file: C:\Users\xyzc\memhub\memory\vega-atr-agent-instructions.md, authored+signed by Chris "christopher_sme", SuperAnnotat
 - [Vega batch4 prep boundary](vega-batch4-prep-boundary.md) — Batch4 (5 items: 00039, 00273, 00275, 00276, 00277) agreed division of labor, 2026-12-02: Aura does scaffolding only — prep worksheets at C:\Users\xyzc\Document
-- [Vega 00273 QA prep](vega-00273-qa-prep.md) — QA feedback and four-stage comparison-only poster prep; awaiting Dusan review
+- [Vega 00273 QA prep](vega-00273-qa-prep.md) — QA feedback and four proof panels with eight detailed subtasks; awaiting Dusan agreement
 - [Vega task picker flow](vega-task-picker-flow.md) — Get Task = pick facets (language/area/subtask-category/app) over a pre-generated task DB; descriptions come pre-generated; AI role = humanized reword only
 - [Vega customer support deck status](vega-customer-support-deck-status.md) — b5ede5a2 GenSubmitted 2026-12-02; QA return belongs to 0031; 960/960 verified; filename mismatch pre-flagged (fix = rename, not re-record)
 - [Vega pilot handoff for agents](vega-pilot-handoff-for-agents.md) — FULL ONBOARDING for Codex/Claude Code: authority chain, what's authorized vs forbidden, verification playbook, key paths; READ THIS FIRST when a Vega/Altair request arrives
