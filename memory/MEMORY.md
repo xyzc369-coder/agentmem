@@ -57,6 +57,7 @@
 - [Vega batch4 prep boundary](vega-batch4-prep-boundary.md) — agent comparison prep for 00039 and 00273–00277; Dusan records and approves the final task
 - [Vega 00273 QA prep](vega-00273-qa-prep.md) — QA-aligned description and eight agreed subtasks saved and persistence verified on item 209730265
 - [Vega 00274 QA prep](vega-00274-qa-prep.md) — humanized description and ten subtasks saved and verified on item 209730266; awaiting Dusan's submit review
+- [Vega 00275 QA prep](vega-00275-qa-prep.md) — QA-requested rewrite drafted for assigned item 209730267; awaiting Dusan's wording approval
 - [Vega task picker flow](vega-task-picker-flow.md) — agent selects facets, fetches a pre-generated task, and prepares comparison wording and execution steps
 - [Vega customer support deck status](vega-customer-support-deck-status.md) — b5ede5a2 GenSubmitted 2026-12-02; QA return belongs to 0031; 960/960 verified; filename mismatch pre-flagged (fix = rename, not re-record)
 - [Vega pilot handoff for agents](vega-pilot-handoff-for-agents.md) — current picker, comparison drafting, ATR, approval, and human-recording boundaries
