@@ -1,0 +1,8 @@
+---
+name: vega-abfb382c-rerecord-staging
+description: abfb382c-8cc5-4e87-a472-42221539701b = "2024 Sales Dataset Cleaning and Analytics in PowerShell and MySQL CLI". Re-record staged 2026-12-02: scripts at C:\Users
+metadata:
+  type: project
+---
+
+abfb382c-8cc5-4e87-a472-42221539701b = "2024 Sales Dataset Cleaning and Analytics in PowerShell and MySQL CLI". Re-record staged 2026-12-02: scripts at C:\Users\xyzc\Documents\rest\Altair-Batch4-prep\ (stage_rerecord_abfb.ps1 + verify_rerecord_abfb.ps1). Staging recreates Desktop\Sales_Analytics_2024\ with the archived input sales_raw_2024.csv (SHA256 6008545D3F6C...FE787, 250 rows + header — hash-identical in BOTH takes 43baa163 and abfb382c initial_files, so take 3 starts identical), starts MySQL 8.4.9 fresh datadir %TEMP%\sales2026_rerecord_data on 3306 root/empty (connect via '--host=127.0.0.1' long-form args; short -h127.0.0.1 gets split by PS arg parsing into host '127'), checks sales_db absent. Pipeline: Import-Csv → CREATE sales_db/sales_raw/sales_clean → mysql CLI typed by hand → Export-Csv -Encoding UTF8 outputs: sales_clean_2024.csv (240 data rows = 241 lines), sales_by_region.csv, top5_products.csv, monthly_trend.csv, sales_summary.txt. Task 43baa163 (Nov 25, v3, 153 steps 28min) = take 1, abfb382c (Nov 27 23:50, v4, 532 steps) = take 2 = the one with the 18h45m idle-tail duration anomaly. RECORDING ITSELF IS DUSAN'S — agent only stages env, then verify_rerecord_abfb.ps1 after stop, then ATR upload. Watch: stop recorder promptly (take 2 idled 17h18m post-task); keep Chrome closed during record (distraction finding killed take 2's QA? — chrome x22 running at staging).

@@ -60,3 +60,4 @@
 - [Vega pilot handoff for agents](vega-pilot-handoff-for-agents.md) — FULL ONBOARDING for Codex/Claude Code: authority chain, what's authorized vs forbidden, verification playbook, key paths; READ THIS FIRST when a Vega/Altair request arrives
 - [Vega task34 ATR repair](vega-task34-atr-repair.md) — Task 34 correct recording is 14cf46e4; v0008 has media_contact_rules.csv + recovered filter_creation_log.xlsx; wrong 9016d60d ID caused QA mismatch
 - [Codex ATR reconstruction results](codex-reconstruction-results.md) — 2026-12-02 independent 42-recording ATR triage; Aura comparison files kept unread under the blind protocol
+- [Vega abfb382c rerecord staging](vega-abfb382c-rerecord-staging.md) — abfb382c-8cc5-4e87-a472-42221539701b = "2024 Sales Dataset Cleaning and Analytics in PowerShell and MySQL CLI". Re-record staged 2026-12-02: scripts at C:\Users
