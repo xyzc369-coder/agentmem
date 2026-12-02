@@ -1,0 +1,8 @@
+---
+name: vega-task35-rework
+description: Task 35 = P_Altair_Batch3_00035, SuperAnnotate item 208607991, "Journalism Editorial Database Round Trip (Google Sheets -> MySQL -> CSV)". Master: C:\Users\xyzc
+metadata:
+  type: project
+---
+
+Task 35 = P_Altair_Batch3_00035, SuperAnnotate item 208607991, "Journalism Editorial Database Round Trip (Google Sheets -> MySQL -> CSV)". Master: C:\Users\xyzc\Documents\rest\Task 35 - Excel MySQL Roundtrip\MASTER_INSTRUCTIONS_TASK35.md. ATR recording id 5e781cdd-322a-4d38-b71b-10ef3bee77cb (208 steps, 4 plan segments). v0003 returned by QA on 2026-11-23 with: (1) plan descriptions 2 and 3 did not match the form wording; (2) a must-fix "SuperAnnotate is visible" finding (segment 3, t=225/237/239/242/254 s, "Apps involved: agent-trace-recorder"); (3) low LLM confidence 0.50; (4) xyzc369@gmail.com email mismatch; (5) timestamp-reversal warning (423 reversals, max 15.2 ms). Backups/objection text at C:\Users\xyzc\Documents\rest\ATR-repair-backups\5e781cdd-322a-4d38-b71b-10ef3bee77cb-before-qa-label-fix\ (QA-follow-up.txt, step_annotations.json, exhibits-segment3\). COMPLETED: plan descriptions fixed -> uploaded as ATR v0004 under milodule3@gmail.com (cloud history confirms). The vendor string "superannotate" is embedded in the recorder's own app id ai.superannotate.agenttracerecorder (its taskbar button in the shell a11y tree) -> likely QA self-match false positive; formal objection filed asking QA to produce the exact matched a11y entry or overturn. xyzc369@gmail.com confirmed by user as intentional mock account. Next: wait for human QA review of v0004, or re-record if QA insists.
