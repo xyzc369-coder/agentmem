@@ -31,3 +31,5 @@ bash ~/memhub/bin/install-linux.sh
 - If the network is down, everything still works locally; the next sync catches up.
 - Deleting a memory: delete the `.md` file and run `memsync`. The index line and the Aura
   key go with it.
+# agentmem
+mem
