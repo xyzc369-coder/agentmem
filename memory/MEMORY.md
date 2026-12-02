@@ -56,10 +56,11 @@
 - [Vega atr pilot instructions](vega-atr-pilot-instructions.md) — BREAKING CHANGE for Vega/Altair work (file: C:\Users\xyzc\memhub\memory\vega-atr-agent-instructions.md, authored+signed by Chris "christopher_sme", SuperAnnotat
 - [Vega batch4 prep boundary](vega-batch4-prep-boundary.md) — agent comparison prep for 00039 and 00273–00277; Dusan records and approves the final task
 - [Vega 00273 QA prep](vega-00273-qa-prep.md) — QA-aligned description and eight agreed subtasks saved and persistence verified on item 209730265
-- [Vega 00274 QA prep](vega-00274-qa-prep.md) — QA-driven context, purpose, and complexity proposal; source-file framing pending Dusan review
+- [Vega 00274 QA prep](vega-00274-qa-prep.md) — humanized description and ten subtasks saved and verified on item 209730266; awaiting Dusan's submit review
 - [Vega task picker flow](vega-task-picker-flow.md) — agent selects facets, fetches a pre-generated task, and prepares comparison wording and execution steps
 - [Vega customer support deck status](vega-customer-support-deck-status.md) — b5ede5a2 GenSubmitted 2026-12-02; QA return belongs to 0031; 960/960 verified; filename mismatch pre-flagged (fix = rename, not re-record)
 - [Vega pilot handoff for agents](vega-pilot-handoff-for-agents.md) — current picker, comparison drafting, ATR, approval, and human-recording boundaries
 - [Vega task34 ATR repair](vega-task34-atr-repair.md) — Task 34 correct recording is 14cf46e4; v0008 has media_contact_rules.csv + recovered filter_creation_log.xlsx; wrong 9016d60d ID caused QA mismatch
 - [Codex ATR reconstruction results](codex-reconstruction-results.md) — 2026-12-02 independent 42-recording ATR triage; Aura comparison files kept unread under the blind protocol
 - [Vega abfb382c rerecord staging](vega-abfb382c-rerecord-staging.md) — abfb382c-8cc5-4e87-a472-42221539701b = "2024 Sales Dataset Cleaning and Analytics in PowerShell and MySQL CLI". Re-record staged 2026-12-02: scripts at C:\Users
+- [ATR upload via socket recipe](atr-upload-socket-recipe.md) — how to trigger the ATR upload for a recording (socket.io event, working client at Altair-Batch4-prep\atr_socket_upload.py); used to push b5ede5a2 v3 on 2026-12-02
