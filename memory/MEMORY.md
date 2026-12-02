@@ -49,4 +49,7 @@
 - [User dusan profile](user-dusan-profile.md) — Dusan — contractor recording human computer-use traces for Project Vega (SuperAnnotate) on Windows 11. Non-developer; works by dictation (speech-to-text, so exp
 - [Cross agent shared memory](cross-agent-shared-memory.md) — One shared brain for Claude Code, Aura and Codex across Linux and Windows — repo ~/memhub, command `memsync`
 - [Vega2 task assignment knowledge](vega2-task-assignment-knowledge.md) — Documented the SuperAnnotate task assignment process for Project Vega2 based on analysis of ATR scripts, task directories, and Vega workflow documentation. Key
+- [Vega ATR pilot — AI requested](vega-atr-agent-instructions.md) — Chris (SME Ops) signed pilot: AI requested for ATR inspection/step-mapping/annotation/verification; supersedes no-AI for those activities only
 - [Vega task35 rework](vega-task35-rework.md) — Task 35 = P_Altair_Batch3_00035, SuperAnnotate item 208607991, "Journalism Editorial Database Round Trip (Google Sheets -> MySQL -> CSV)". Master: C:\Users\xyzc
+- [Vega atr pilot instructions](vega-atr-pilot-instructions.md) — BREAKING CHANGE for Vega/Altair work (file: C:\Users\xyzc\memhub\memory\vega-atr-agent-instructions.md, authored+signed by Chris "christopher_sme", SuperAnnotat
+- [Vega batch4 prep boundary](vega-batch4-prep-boundary.md) — Batch4 (5 items: 00039, 00273, 00275, 00276, 00277) agreed division of labor, 2026-12-02: Aura does scaffolding only — prep worksheets at C:\Users\xyzc\Document
