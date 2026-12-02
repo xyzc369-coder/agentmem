@@ -57,3 +57,4 @@
 - [Vega task picker flow](vega-task-picker-flow.md) — Get Task = pick facets (language/area/subtask-category/app) over a pre-generated task DB; descriptions come pre-generated; AI role = humanized reword only
 - [Vega customer support deck status](vega-customer-support-deck-status.md) — b5ede5a2 GenSubmitted 2026-12-02; QA return belongs to 0031; 960/960 verified; filename mismatch pre-flagged (fix = rename, not re-record)
 - [Vega pilot handoff for agents](vega-pilot-handoff-for-agents.md) — FULL ONBOARDING for Codex/Claude Code: authority chain, what's authorized vs forbidden, verification playbook, key paths; READ THIS FIRST when a Vega/Altair request arrives
+- [Codex ATR reconstruction results](codex-reconstruction-results.md) � 2026-12-02 independent 42-recording ATR triage; Aura comparison files kept unread under the blind protocol
