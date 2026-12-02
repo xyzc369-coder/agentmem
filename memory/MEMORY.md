@@ -1,4 +1,5 @@
 - [ATR in Chrome](atr-web-chrome.md) — run Agent Trace Recorder UI as a web page; C:\Users\dusan\ATR-Web, shim + python server; Start Menu "Agent Trace Recorder (Chrome)"
+- [Aura Bridge browser use](aura-bridge-browser-use.md) — agent workflow for checking the bridge, using owned tabs, verifying actions, and closing tabs
 - [Update aura from GitHub (Windows)](aura-update-from-github-windows.md) — clone+npm build+`npm i -g .`; no prepare script so direct git install breaks; git at Program Files\Git
 - [Hermes surveillance skill](hermes-surveillance-skill.md) — webcam→Telegram every N min; surstart/surstop; @Herme_duxbot
 - [Google account roles](google-account-roles.md) — milodule3 = main/signups; leanproiq = files & backups
