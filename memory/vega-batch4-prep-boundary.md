@@ -1,11 +1,11 @@
 ---
 name: vega-batch4-prep-boundary
-description: Batch4 division for items 00039, 00273, 00275, 00276, and 00277: agent comparison prep and checks; Dusan records and decides
+description: Batch4 division for items 00039, 00273, 00274, 00275, 00276, and 00277: agent comparison prep and checks; Dusan records and decides
 metadata:
   type: project
 ---
 
-Batch4 items 00039, 00273, 00275, 00276, and 00277 use the shared Vega pilot workflow. Prep worksheets and comparison documents live in C:\Users\xyzc\Documents\rest\Altair-Batch4-prep\. Agents may prepare humanized descriptions and executable subtask logic from platform-generated assignments, incorporating task-specific QA feedback as a labeled comparison line. Dusan prepares or reviews his own line and decides what ships. Populate the SuperAnnotate description and subtask fields only after Dusan agrees on the exact wording and steps.
+Batch4 items 00039, 00273, 00274, 00275, 00276, and 00277 use the shared Vega pilot workflow. Prep worksheets and comparison documents live in C:\Users\xyzc\Documents\rest\Altair-Batch4-prep\. Agents may prepare humanized descriptions and executable subtask logic from platform-generated assignments, incorporating task-specific QA feedback as a labeled comparison line. Dusan prepares or reviews his own line and decides what ships. Populate the SuperAnnotate description and subtask fields only after Dusan agrees on the exact wording and steps.
 
 This supersedes the earlier 2026-12-02 note that Dusan must dictate all wording and that AI-authored comparison drafts are prohibited. The current clarification is limited to preparing and comparing platform-generated tasks; agents still do not author tasks from scratch or invent specifications, goals, apps, or outputs.
 
