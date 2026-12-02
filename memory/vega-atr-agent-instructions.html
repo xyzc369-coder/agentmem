@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Project Vega + ATR Agent Instructions</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #0f766e;
+      --accent-soft: #f0fdfa;
+      --accent-border: #99f6e4;
+      --code-bg: #f1f5f9;
+      --code-text: #0f172a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 40px 20px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 40px 44px;
+      box-shadow: 0 4px 24px rgba(15, 23, 42, 0.05);
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 18px;
+      margin-bottom: 24px;
+    }
+    .eyebrow {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 28px;
+      line-height: 1.25;
+      color: var(--text);
+    }
+    h2 {
+      margin-top: 30px;
+      margin-bottom: 12px;
+      font-size: 19px;
+      color: var(--text);
+      border-left: 4px solid var(--accent);
+      padding-left: 12px;
+    }
+    p, li { color: #1e293b; font-size: 15px; }
+    ul, ol { padding-left: 22px; }
+    li { margin-bottom: 8px; }
+    .callout {
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      border-left: 5px solid var(--accent);
+      border-radius: 10px;
+      padding: 16px 20px;
+      margin: 20px 0 26px;
+    }
+    .callout-title {
+      font-weight: 700;
+      color: var(--accent);
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 6px;
+    }
+    .callout p { margin: 0; color: #134e4a; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 13.5px;
+      background: var(--code-bg);
+      color: var(--code-text);
+      padding: 2px 6px;
+      border-radius: 5px;
+      border: 1px solid var(--border);
+    }
+    pre {
+      background: #0f172a;
+      color: #e2e8f0;
+      padding: 14px 16px;
+      border-radius: 8px;
+      overflow-x: auto;
+      font-size: 13px;
+      line-height: 1.5;
+    }
+    pre code {
+      background: transparent;
+      color: inherit;
+      border: none;
+      padding: 0;
+    }
+    .signoff {
+      margin-top: 36px;
+      padding: 18px 22px;
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    .signoff h3 {
+      margin: 0 0 10px;
+      font-size: 15px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+    }
+    .signoff ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .signoff li { margin-bottom: 4px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="eyebrow">Project Vega · Agent Trace Recorder (ATR)</div>
+      <h1>Project Vega + ATR Agent Instructions</h1>
+    </header>
+
+    <div class="callout">
+      <div class="callout-title">Important: AI Is Requested, Not Forbidden</div>
+      <p>
+        This is the <strong>first pilot program where AI assistance is explicitly requested</strong> (not forbidden).
+        <strong>This is part of reinforcement learning</strong>, so AI agents are expected to actively assist with ATR
+        recording inspection, step-to-subtask mapping, milestone annotation, and verification.
+      </p>
+    </div>
+
+    <h2>1. Context &amp; Purpose</h2>
+    <p>
+      In Project Vega, tasks are recorded using <strong>Agent Trace Recorder (ATR)</strong> alongside OBS. After
+      recording, each trace must have:
+    </p>
+    <ol>
+      <li>A complete <code>task_description</code></li>
+      <li>Attached <code>initial_files</code> (before-task source files) and <code>final_files</code> (after-task deliverables)</li>
+      <li><code>html.jsonl</code> browser DOM capture (non-empty when a browser is used)</li>
+      <li>Every reduced step (<code>0..N-1</code>) mapped to a <code>plan_segment</code> in <code>step_annotations.json</code>, with key milestone steps marked <code>important: true</code> and annotated with a clear <code>note</code>.</li>
+    </ol>
+
+    <h2>2. Key Paths &amp; Endpoints</h2>
+    <ul>
+      <li><strong>ATR Backend API:</strong> <code>http://127.0.0.1:5328/api/recordings</code> (lists <code>not_uploaded_recordings</code> and <code>uploaded_recordings</code> with <code>task_id</code>, <code>creation_time</code>, <code>has_initial_files</code>, <code>has_final_files</code>, <code>task_description</code>, and <code>processing_state</code>).</li>
+      <li><strong>Recordings Directory:</strong> <code>C:\Users\xyzc\AppData\Roaming\Agent Trace Recorder\runtime\Recordings\&lt;recording_id&gt;\</code>
+        <ul>
+          <li><code>task.json</code> &amp; <code>task_name.json</code> — task metadata, <code>task_description</code>, <code>attachments.initial</code>, <code>attachments.final</code>, <code>processing_validation</code> (<code>clip_count</code>, <code>reduced_event_count</code>).</li>
+          <li><code>initial_files/</code> &amp; <code>final_files/</code> — attached before/after product files.</li>
+          <li><code>html.jsonl</code> — browser DOM snapshots (verify non-empty if browser was used).</li>
+          <li><code>reduced_events_vis.jsonl</code> — one JSON object per reduced step (<code>0..N-1</code>), containing <code>id</code>, <code>action</code>, <code>description</code>, <code>start_time</code>, <code>end_time</code>, <code>target</code>, and <code>axtree</code>.</li>
+          <li><code>step_annotations.json</code> — step-to-subtask mapping and milestone notes.</li>
+        </ul>
+      </li>
+    </ul>
+
+    <h2>3. Step-by-Step Workflow</h2>
+    <ol>
+      <li><strong>Identify the target recording:</strong> Query <code>http://127.0.0.1:5328/api/recordings</code> and sort by <code>creation_time</code> descending. If multiple candidate recordings exist or task info is ambiguous, ask the user/coordinator before modifying anything.</li>
+      <li><strong>Verify metadata, files, and DOM capture:</strong> Inspect <code>task.json</code> in the recording folder. Confirm <code>task_description</code> is populated, <code>initial_files/</code> and <code>final_files/</code> contain the expected before/after files, <code>processing_state</code> is <code>complete</code>, and <code>html.jsonl</code> is non-empty (if browser activity occurred).</li>
+      <li><strong>Analyze <code>reduced_events_vis.jsonl</code>:</strong> Count total steps (<code>N</code>, indexed <code>0</code> to <code>N-1</code>). Scan <code>start_time</code> and <code>description</code> (especially <code>Type:</code> milestones and app/slide transitions) to identify exact step boundaries for each sub-task.</li>
+      <li><strong>Generate <code>step_annotations.json</code>:</strong>
+        <pre><code>{
+  "version": 1,
+  "updated_at": "&lt;ISO-8601 UTC timestamp&gt;",
+  "step_notes": {
+    "0": { "step_id": 0, "important": true, "note": "...", "plan_segment_id": "segment-01" }
+  },
+  "plan_segments": [
+    { "id": "segment-01", "description": "...", "order": 0, "ranges": [{ "start_step_id": 0, "end_step_id": 75 }] }
+  ]
+}</code></pre>
+        Ensure every step <code>0..N-1</code> is covered contiguously without gaps, and mark key transition/milestone steps with <code>important: true</code> and a concise <code>note</code>.
+      </li>
+      <li><strong>Verify:</strong> Confirm <code>len(step_notes) == reduced_event_count</code> and all <code>plan_segments</code> ranges are contiguous.</li>
+    </ol>
+
+    <section class="signoff">
+      <h3>Attribution &amp; Sign-Off</h3>
+      <ul>
+        <li><strong>Author / Signed by:</strong> Chris (<code>christopher_sme</code>)</li>
+        <li><strong>Role:</strong> SuperAnnotate AI Operations Senior Associate</li>
+        <li><strong>Team:</strong> SME Staff / SME Ops Team</li>
+      </ul>
+    </section>
+  </div>
+</body>
+</html>
