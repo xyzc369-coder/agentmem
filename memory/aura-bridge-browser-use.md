@@ -23,3 +23,5 @@ For a connection check, open a harmless page in an agent-owned tab, verify that 
 On 2026-12-02 the aura browser reported connected with a compatible extension; a page read and link navigation both succeeded. Recheck live status each session because connection state can change.
 
 Related: [[cross-agent-shared-memory]].
+
+User preference (2026-12-02): after creating a reviewable deliverable, open it directly for Dusan instead of leaving him to find it in folders. Aura Bridge blocks local file URLs, so open local HTML through the OS default app; use a local HTTP tab only when browser interaction is needed.
