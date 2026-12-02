@@ -1,22 +1,28 @@
 ---
 name: vega-task-picker-flow
-description: "SuperAnnotate task creation is a facet PICKER over a pre-generated task database — nobody authors tasks; Get Task assigns item + description"
+description: SuperAnnotate serves pre-generated tasks through the picker; agents select facets, prepare a comparison description and execution list, and Dusan records
 metadata:
   type: project
 ---
 
-Clarified by Dusan 2026-12-02: task creation in SuperAnnotate is **a picker, not a design step**. The platform holds a database of pre-generated tasks. The flow:
+SuperAnnotate holds a database of pre-generated tasks. The agent does not author a new task from scratch. When starting from the empty picker:
 
-1. Pick **language** — English as system language
-2. Pick **area** — Creative or the second category (exact platform name still to be confirmed from the item page)
-3. Pick **subtask category** — image editing / video editing / etc.
-4. Pick **application**
-5. Click **Get Task** → platform assigns the item **with a pre-generated description already attached**
+1. Set the computer-language field to English.
+2. Choose the area that fits the work, such as Creative or the current applicable category.
+3. Choose the subtask category that fits the work, such as image editing or video editing.
+4. Choose the application that fits the task.
+5. Click Generate Task to request the platform-generated item.
 
-Nobody authors tasks or descriptions from scratch. The authorized AI role on text is only the **humanized reword** of the platform-generated description into natural request style — design, purpose, apps, outputs stay identical. See [[vega_pilot_role_definition]].
+Read the available facet names from the page. Make reasonable choices when context is clear; ask Dusan when an area, subtask category, or application cannot be determined from the task context.
 
-This is the first **recursive learning** program with heavy human + AI involvement; the collaboration itself is under study.
+## After the task arrives
 
-Operational note: item requests can hit "You've reached the limit for assigned items" (happened 24 Nov) — new items are only requestable after the queue clears and slots free up.
+- Rewrite the generated description as a natural request from a person asking an AI for help. Preserve its objective, apps, specs, and outputs; remove robotic or meta wording.
+- Prepare an executable subtask list. Organize the order and add logical execution details needed to make the existing requirements clear. QA-driven changes can be presented as the agent's comparison line.
+- Dusan prepares his own description and steps. Compare both lines and resolve wording or logic together.
+- Populate the description and subtask fields only after Dusan agrees on the exact text and steps.
+- Dusan performs and records the task. The agent does not operate the apps to produce the trace.
 
-Pending: the 5 Batch4 platform-generated descriptions (00039, 00273, 00275, 00276, 00277) to be pasted by Dusan for humanizing into the HTML worksheets.
+This is the recursive-learning pilot: the comparison is intended to show where the process can improve. The platform-generated task remains the source of its requirements.
+
+Related: [[vega_pilot_role_definition]], [[vega-pilot-handoff-for-agents]].

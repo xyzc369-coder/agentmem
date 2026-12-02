@@ -4,13 +4,13 @@
 - [Hermes surveillance skill](hermes-surveillance-skill.md) — webcam→Telegram every N min; surstart/surstop; @Herme_duxbot
 - [Google account roles](google-account-roles.md) — milodule3 = main/signups; leanproiq = files & backups
 - [Hermes python ownership fix](hermes-python-ownership-fix.md) — "Permission denied" on hermes's bundled python was broken file ownership, not a broken binary; fixed 2026-09-29
-- [No AI on Vega tasks](feedback_no_ai_on_vega_tasks.md) — hard rule: never do, draft, or cross-check Vega task content; the contract bans Claude outright
+- [No AI on Vega tasks](feedback_no_ai_on_vega_tasks.md) — historical pre-pilot restriction; current signed pilot allows defined task-prep comparison while Dusan records
 - [User profile](user_profile.md) — Dusan, Vega trace-recording contractor on Windows 11; non-developer, dictates messages
 - [Project Vega workflow](project_vega_workflow.md) — item lifecycle, the html.jsonl DOM-capture bug and its fixes, state of tasks 166/167
 - [Vega materials](reference_vega_materials.md) — where the guides, ATR extension builds, checklist, and support channels live
 - [AURA.md convention](aura-md-convention.md) — AURA.md is the house agent-rules file, root-only, silently truncated at 2000 chars
 - [Surface confusion in repos](aura-surface-confusion.md) — website vs repo page vs app shell share one git tree; agents keep editing the wrong one
-- [Vega LLM restriction](vega-llm-restriction.md) — Project Vega bans Claude/closed-source LLMs on the work; only recorder/OBS infra help allowed
+- [Vega LLM restriction](vega-llm-restriction.md) — historical pre-pilot restriction; current signed pilot authorizes defined task-prep and ATR comparison work
 - [BT audio dies after OBS takes](bt-audio-obs-transport-drop.md) — bluez sink goes SUSPENDED post-recording; bluetoothctl connect or restart wireplumber
 - [Aura 50-day trial automation](aura-50-day-trial-automation.md) — one guarded code path via aura-trial-run.sh; Persistent timer fires on enable; granite-4-h-tiny is the real backend
 - [Coastline Drive game](coastline-drive-game.md) — Android open-world driving game at ~/Projects/coastline-drive; Unity 6 URP, Blender flatpak pipeline, Redmi 15C target
@@ -51,14 +51,14 @@
 - [Cross agent shared memory](cross-agent-shared-memory.md) — One shared brain for Claude Code, Aura and Codex across Linux and Windows — repo ~/memhub, command `memsync`
 - [Vega2 task assignment knowledge](vega2-task-assignment-knowledge.md) — Documented the SuperAnnotate task assignment process for Project Vega2 based on analysis of ATR scripts, task directories, and Vega workflow documentation. Key
 - [Vega ATR pilot — AI requested](vega-atr-agent-instructions.md) — Chris (SME Ops) signed pilot: AI requested for ATR inspection/step-mapping/annotation/verification; supersedes no-AI for those activities only
-- [Vega pilot role definition](vega_pilot_role_definition.md) — two-layer checking, human in the loop: Dusan does task → Aura's parallel comparison line (never source of truth, never creates/changes tasks) → Dusan final check; purpose is accurately isolating what needs improvement
+- [Vega pilot role definition](vega_pilot_role_definition.md) — agent prepares a humanized task and execution comparison; Dusan records and decides
 - [Vega task35 rework](vega-task35-rework.md) — Task 35 = P_Altair_Batch3_00035, SuperAnnotate item 208607991, "Journalism Editorial Database Round Trip (Google Sheets -> MySQL -> CSV)". Master: C:\Users\xyzc
 - [Vega atr pilot instructions](vega-atr-pilot-instructions.md) — BREAKING CHANGE for Vega/Altair work (file: C:\Users\xyzc\memhub\memory\vega-atr-agent-instructions.md, authored+signed by Chris "christopher_sme", SuperAnnotat
-- [Vega batch4 prep boundary](vega-batch4-prep-boundary.md) — Batch4 (5 items: 00039, 00273, 00275, 00276, 00277) agreed division of labor, 2026-12-02: Aura does scaffolding only — prep worksheets at C:\Users\xyzc\Document
+- [Vega batch4 prep boundary](vega-batch4-prep-boundary.md) — agent comparison prep for Batch4; Dusan records and approves the final task
 - [Vega 00273 QA prep](vega-00273-qa-prep.md) — QA feedback and four proof panels with eight detailed subtasks; awaiting Dusan agreement
-- [Vega task picker flow](vega-task-picker-flow.md) — Get Task = pick facets (language/area/subtask-category/app) over a pre-generated task DB; descriptions come pre-generated; AI role = humanized reword only
+- [Vega task picker flow](vega-task-picker-flow.md) — agent selects facets, fetches a pre-generated task, and prepares comparison wording and execution steps
 - [Vega customer support deck status](vega-customer-support-deck-status.md) — b5ede5a2 GenSubmitted 2026-12-02; QA return belongs to 0031; 960/960 verified; filename mismatch pre-flagged (fix = rename, not re-record)
-- [Vega pilot handoff for agents](vega-pilot-handoff-for-agents.md) — FULL ONBOARDING for Codex/Claude Code: authority chain, what's authorized vs forbidden, verification playbook, key paths; READ THIS FIRST when a Vega/Altair request arrives
+- [Vega pilot handoff for agents](vega-pilot-handoff-for-agents.md) — current picker, comparison drafting, ATR, approval, and human-recording boundaries
 - [Vega task34 ATR repair](vega-task34-atr-repair.md) — Task 34 correct recording is 14cf46e4; v0008 has media_contact_rules.csv + recovered filter_creation_log.xlsx; wrong 9016d60d ID caused QA mismatch
 - [Codex ATR reconstruction results](codex-reconstruction-results.md) — 2026-12-02 independent 42-recording ATR triage; Aura comparison files kept unread under the blind protocol
 - [Vega abfb382c rerecord staging](vega-abfb382c-rerecord-staging.md) — abfb382c-8cc5-4e87-a472-42221539701b = "2024 Sales Dataset Cleaning and Analytics in PowerShell and MySQL CLI". Re-record staged 2026-12-02: scripts at C:\Users

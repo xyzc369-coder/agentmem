@@ -1,8 +1,16 @@
 ---
 name: vega-batch4-prep-boundary
-description: Batch4 (5 items: 00039, 00273, 00275, 00276, 00277) agreed division of labor, 2026-12-02: Aura does scaffolding only — prep worksheets at C:\Users\xyzc\Document
+description: Batch4 division for items 00039, 00273, 00275, 00276, and 00277: agent comparison prep and checks; Dusan records and decides
 metadata:
   type: project
 ---
 
-Batch4 (5 items: 00039, 00273, 00275, 00276, 00277) agreed division of labor, 2026-12-02: Aura does scaffolding only — prep worksheets at C:\Users\xyzc\Documents\rest\Altair-Batch4-prep\, CC0 licensing research, privacy pre-flight, ATR checks, mechanical post-record validation (step->subtask 1:1 mapping, important-tag notes, 150+ count, files/ID/Sources filled). Dusan dictates ALL task content (description, subtasks) in his own voice, then rewrites; he explicitly rejected AI-authored drafts even with human rewrite ("completely change it" is not enough — provenance, not voice, is the issue). Task 39 may already have a corrected concept from the 24-Nov session (logos V3, titles V4, rectangular masks, slow-motion duration semantics) — check before designing. The Discord DM from Miguel Soriano (QAL, 29 Nov, file: Downloads\Group Chat That's All Fun & Games.md) is task-280 QA feedback about matching subtasks to the recording; it does NOT authorize AI-authored content. Standing hard rule unchanged: never draft Vega/Altair task content.
+Batch4 items 00039, 00273, 00275, 00276, and 00277 use the shared Vega pilot workflow. Prep worksheets and comparison documents live in C:\Users\xyzc\Documents\rest\Altair-Batch4-prep\. Agents may prepare humanized descriptions and executable subtask logic from platform-generated assignments, incorporating task-specific QA feedback as a labeled comparison line. Dusan prepares or reviews his own line and decides what ships. Populate the SuperAnnotate description and subtask fields only after Dusan agrees on the exact wording and steps.
+
+This supersedes the earlier 2026-12-02 note that Dusan must dictate all wording and that AI-authored comparison drafts are prohibited. The current clarification is limited to preparing and comparing platform-generated tasks; agents still do not author tasks from scratch or invent specifications, goals, apps, or outputs.
+
+Dusan alone performs and records the assigned task. Agent assistance remains available for task-picker facets, description and subtask comparison, licensing research, privacy pre-flight, ATR checks, and mechanical post-record validation (step-to-subtask mapping, important-tag notes, count, files, ID, and Sources).
+
+Task 39 may already have a corrected concept from the 24-Nov session (logos V3, titles V4, rectangular masks, slow-motion duration semantics); check before preparing its comparison line. The Discord DM from Miguel Soriano (QAL, 29 Nov, Downloads\Group Chat That's All Fun & Games.md) concerns task 280 QA feedback and is not authority for a different task.
+
+Related: [[vega-pilot-handoff-for-agents]], [[vega_pilot_role_definition]], [[vega-task-picker-flow]].
