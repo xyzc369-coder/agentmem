@@ -11,4 +11,6 @@ Codex prepared `C:\Users\xyzc\Documents\rest\Altair-Batch4-prep\P_Altair_Batch4_
 
 The SuperAnnotate description and subtasks have not been changed, validated, or submitted. Dusan performs and records the task and decides what ships.
 
+UPDATE 2026-12-03: The Desktop staging folder is refreshed at `C:\Users\xyzc\Desktop\Task_277_Icon_Kit`. `Task_Files` contains only `icon_specs.csv` with six synthetic rows (home, search, settings, campaign, analytics, system_update), while `Outputs` remains empty for Dusan to create during recording. A Dusan-facing step-by-step guide is at `Task_277_Inkscape_Guide.html` in the parent folder, outside Task_Files. It defines exact centered shape coordinates, SVG and category-coded PNG names, 96→192 and 128→256 export dimensions, and summary.txt contents. Inkscape 1.4.4 was installed at `C:\Program Files\Inkscape\bin\inkscape.exe`. Do not pre-create the icon outputs or begin recording until validation approves the item.
+
 Related: [[vega-batch4-prep-boundary]], [[vega-pilot-handoff-for-agents]], [[vega-task-picker-flow]].
