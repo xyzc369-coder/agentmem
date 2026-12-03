@@ -68,3 +68,4 @@
 - [Vega abfb382c rerecord staging](vega-abfb382c-rerecord-staging.md) — abfb382c-8cc5-4e87-a472-42221539701b = "2024 Sales Dataset Cleaning and Analytics in PowerShell and MySQL CLI". Re-record staged 2026-12-02: scripts at C:\Users
 - [ATR upload via socket recipe](atr-upload-socket-recipe.md) — how to trigger the ATR upload for a recording (socket.io event, working client at Altair-Batch4-prep\atr_socket_upload.py); used to push b5ede5a2 v3 on 2026-12-02
 - [Swarm 2026 12 03 verifier findings](swarm-2026-12-03-verifier-findings.md) — Verifier report 2026-12-03 15:13 (swarm "Fix ATR Tasks & Submit via Aura Bridge"): VERIFIED — recording 5e781cdd (task 35) fixed and re-uploaded v0009, status=s
+- [Aura mic windows install](aura-mic-windows-install.md) — aura-mic (github.com/DusanCar-sudo/aura-mic, master) installed 2026-12-03 on the xyzc Windows machine at C:\Users\xyzc\aura-mic; npm install + tsc clean, npm li
