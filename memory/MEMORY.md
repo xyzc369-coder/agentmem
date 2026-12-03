@@ -69,3 +69,5 @@
 - [ATR upload via socket recipe](atr-upload-socket-recipe.md) — how to trigger the ATR upload for a recording (socket.io event, working client at Altair-Batch4-prep\atr_socket_upload.py); used to push b5ede5a2 v3 on 2026-12-02
 - [Swarm 2026 12 03 verifier findings](swarm-2026-12-03-verifier-findings.md) — Verifier report 2026-12-03 15:13 (swarm "Fix ATR Tasks & Submit via Aura Bridge"): VERIFIED — recording 5e781cdd (task 35) fixed and re-uploaded v0009, status=s
 - [Aura mic windows install](aura-mic-windows-install.md) — aura-mic (github.com/DusanCar-sudo/aura-mic, master) installed 2026-12-03 on the xyzc Windows machine at C:\Users\xyzc\aura-mic; npm install + tsc clean, npm li
+
+- [Vega Batch4 validation prep 00274–00277](vega-00274-00277-validation-prep.md) — 00274 QA draft ready for review; 00275–277 blocked by missing sources or unresolved QA conflict
