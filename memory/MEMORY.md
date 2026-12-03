@@ -63,7 +63,7 @@
 - [Vega task picker flow](vega-task-picker-flow.md) — agent selects facets, fetches a pre-generated task, and prepares comparison wording and execution steps
 - [Vega customer support deck status](vega-customer-support-deck-status.md) — b5ede5a2 GenSubmitted 2026-12-02; QA return belongs to 0031; 960/960 verified; filename mismatch pre-flagged (fix = rename, not re-record)
 - [Vega pilot handoff for agents](vega-pilot-handoff-for-agents.md) — current picker, comparison drafting, ATR, approval, and human-recording boundaries
-- [Vega task34 ATR repair](vega-task34-atr-repair.md) — Task 34 correct recording is 14cf46e4; v0008 has media_contact_rules.csv + recovered filter_creation_log.xlsx; wrong 9016d60d ID caused QA mismatch
+- [Vega task34 ATR repair](vega-task34-atr-repair.md) — correct archive is ATR v8 with six validated plan segments; current SA item 208607990 is Returned with blank task/recording/QA fields, so preserved
 - [Codex ATR reconstruction results](codex-reconstruction-results.md) — 2026-12-02 independent 42-recording ATR triage; Aura comparison files kept unread under the blind protocol
 - [Vega abfb382c rerecord staging](vega-abfb382c-rerecord-staging.md) — abfb382c-8cc5-4e87-a472-42221539701b = "2024 Sales Dataset Cleaning and Analytics in PowerShell and MySQL CLI". Re-record staged 2026-12-02: scripts at C:\Users
 - [ATR upload via socket recipe](atr-upload-socket-recipe.md) — how to trigger the ATR upload for a recording (socket.io event, working client at Altair-Batch4-prep\atr_socket_upload.py); used to push b5ede5a2 v3 on 2026-12-02
