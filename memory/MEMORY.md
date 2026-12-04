@@ -72,3 +72,4 @@
 
 - [Vega Batch4 validation prep 00274–00277](vega-00274-00277-validation-prep.md) — 00274 QA draft ready for review; 00275–277 blocked by missing sources or unresolved QA conflict
 - [Vega Altair task mapping 2026-12-03](vega-altair-task-mapping-2026-12-03.md) — items 35/67/70, workflow 5319 statuses, editor indices, and ATR candidates
+- [Aura mic windows loop port](aura-mic-windows-loop-port.md) — 2026-12-04: aura-mic Windows port DONE and E2E-verified on xyzc machine. ffmpeg 9.1 installed via winget (Gyan.FFmpeg, PATH set for new shells; locateFfmpeg() a
