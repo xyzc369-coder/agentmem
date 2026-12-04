@@ -62,7 +62,7 @@
 - [Vega 00277 QA prep](vega-00277-qa-prep.md) — comparison draft for 12 Inkscape icons resolves PNG naming conflict for review; fields unchanged
 - [Vega task picker flow](vega-task-picker-flow.md) — agent selects facets, fetches a pre-generated task, and prepares comparison wording and execution steps
 - [Vega customer support deck status](vega-customer-support-deck-status.md) — b5ede5a2 GenSubmitted 2026-12-02; QA return belongs to 0031; 960/960 verified; filename mismatch pre-flagged (fix = rename, not re-record)
-- [Vega task31 ATR repair](vega-00031-atr-repair.md) — item 208607987 repointed to b5ede5a2, attachment renamed to Customer_Support_Training_Deck.pptx, ATR v0004 uploaded, QA reply posted; GenSubmitted click still pending
+- [Vega task31 ATR repair](vega-00031-atr-repair.md) — item 208607987 repointed to b5ede5a2, attachment renamed to Customer_Support_Training_Deck.pptx, ATR v0004 uploaded, QA reply posted, Send-to-GenSubmitted executed (item left annotator scope)
 - [Vega pilot handoff for agents](vega-pilot-handoff-for-agents.md) — current picker, comparison drafting, ATR, approval, and human-recording boundaries
 - [Vega task34 ATR repair](vega-task34-atr-repair.md) — correct archive is ATR v8 with six validated plan segments; current SA item 208607990 is Returned with blank task/recording/QA fields, so preserved
 - [Codex ATR reconstruction results](codex-reconstruction-results.md) — 2026-12-02 independent 42-recording ATR triage; Aura comparison files kept unread under the blind protocol

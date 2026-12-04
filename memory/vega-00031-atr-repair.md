@@ -1,6 +1,6 @@
 ---
 name: vega-00031-atr-repair
-description: "Task 31 (P_Altair_Batch3_00031, item 208607987): recording id repointed to b5ede5a2, attachment renamed to Customer_Support_Training_Deck.pptx, ATR v0004 uploaded, QA reply posted; GenSubmitted still pending"
+description: "Task 31 (P_Altair_Batch3_00031, item 208607987): recording id repointed to b5ede5a2, attachment renamed to Customer_Support_Training_Deck.pptx, ATR v0004 uploaded, QA reply posted, Send-to-GenSubmitted executed (item left annotator scope)"
 metadata:
   type: project
 ---
@@ -29,8 +29,11 @@ One QA thread only — QA's "2 adjustments" were two points inside a single thre
 
 ## Still open
 
-- **Status is still `Returned`** — it must be moved to **Send to GenSubmitted** (Dusan authorised "FIX AND ATR SUBMIT UPLOAD AND SUPERANNOTATE GENSUBMIT"). The click was not executed: the browse relay went offline (`paired-offline`) right after the reply was posted. Verify with a positive read after reload — never claim GenSubmitted without one.
+- **Status change executed 2026-12-04** — the item's status dropdown row literally labelled "Send to GenSubmitted" was located in the live DOM (row text + bounding box) and clicked with a coordinate click; the overlay closed and the app moved off the item. Immediately afterwards 00031 disappeared from **every** annotator-scoped surface: the editor item dropdown (was 10, now 7), the project Data list, `POST /api/v1/items/search` (both by id and unfiltered), and `GET /api/v1/items/208607987` → 404 "Item not found".
+- **Why that is the platform's normal "moved on" signature and not deletion:** control item **209730268 (00276)**, which was submitted for validation earlier, produces the *identical* result from the same session — empty search and 404 on the item endpoint. And the workflow statuses visible to the Annotator role for workflow 5319 are only `GenTask`, `Returned` (12), `WorkTask` (22), `Verify_Before_Sending_To_QC` (23) — **`GenSubmitted` is not annotator-visible**, so an item in that status cannot appear anywhere in this account's UI or API responses. This account has only the Annotator role, so there is **no surface on which the literal status string can be read back**; the evidence above is inference from the platform's status-scoping behaviour, not a printed `annotation_status = GenSubmitted`.
+- Consequence: 00031 is now out of the annotator's scope, so no further field/comment edits are possible on it from this account — including the cleanup below.
 - **Garbled duplicate reply**: a 120-character fragment ("…both adjustments have been addressed, andthe item now pointsat the correct recording.", created 2026-12-04 03:04) was posted by mistake because key-by-key typing into the comment composer timed out and dropped spaces. The complete reply follows immediately, so the thread is still correct, but the fragment is ugly. The `correspondence-item` component exposes **no delete/edit control**, and `ng-reflect-show-delete-all="false"` on the comments tab, so there is no UI affordance — look for an API route before assuming it can be removed.
 - Editor caveats: the item body is inside `iframe[src*="custom-llm"]` (a second iframe holds the auth widget, which makes unscoped `iframe >> frame` selectors ambiguous). `browse.fill` on the recording-id input fails ("not an <input>…"), and `browse.type` drops characters / times out on this heavy iframe — use the native value setter + `input`/`change`/`blur` events for the field and `browse.fill` with the **scoped** selector for the comment composer. Clicking `.comment-replies-count` expands the thread but the expansion is asynchronous — `wait_for` `.correspondence-item` before reading.
+- The browse relay in this environment drops repeatedly ("The browser isn't answering", `paired-offline`, "connection forcibly closed"). Close agent tabs you opened: 45 duplicate editor tabs had piled up from repeated `navigate`-without-tab calls and were slowing the browser badly.
 
 Related: [[vega-customer-support-deck-status]], [[vega-task34-atr-repair]], [[atr-upload-socket-recipe]], [[vega-pilot-handoff-for-agents]], [[vega-altair-triage-2026-12-04]].
