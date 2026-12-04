@@ -40,6 +40,15 @@ Instead: **object and ask for a human-QA waiver plus a matcher whitelist for `ai
 
 Both items show "**4 more submissions left**"; Auto QA returns do **not** decrement that counter — only a manual QA return does.
 
+## Do NOT confuse this with the "Assigned annotator name is visible" finding (00031)
+
+The two "visibility" must-fixes look alike but are opposite in nature:
+
+- **"SuperAnnotate is visible in the capture"** (00034, 00035) = **tooling false positive**, caused by the recorder's own app id `ai.superannotate.agenttracerecorder` sitting in the Windows shell a11y tree. Re-recording can never clear it, because the recorder must be running to record. → **Objection + whitelist request, never re-record.**
+- **"Assigned annotator name is visible"** (00031) = **TRUE positive**. A full-bundle *text* scan returns 0 hits for "Dusan"/"Milosav"/"Milosavljevic", but the name is rendered as **pixels**: an Explorer window on `C:\Users\xyzc\Downloads` showed `Dusan_Milosavljevic_Resume.pdf` and `Dusan Milosavljevic - Time on projects….png` at t=2404/2407/2419 s of segment 1. → **Re-record is the only fix.**
+
+**Method lesson:** for any "X is visible in the capture" finding, a bundle text scan is necessary but **not sufficient**. Always pull the exact frames the QA cites (from the uploaded video via `http://127.0.0.1:5328/api/fullvideo/<recording_id>` → signed S3 URL → ffmpeg `-ss <t> -frames:v 1`) and OCR them. That is what separated the two findings.
+
 ## Editor mechanics learned (for the next objection)
 
 - The comment composer selector is **`sa-editor-textarea[data-qa-id="comment-input"] textarea`** — the `data-qa-id` is on the `sa-editor-textarea` wrapper, **not** on the inner `<textarea>`. `textarea[data-qa-id="comment-input"]` matches nothing.
@@ -47,6 +56,6 @@ Both items show "**4 more submissions left**"; Auto QA returns do **not** decrem
 - **The overlay closes between separate `execute` calls.** Do navigate → comment mode → anchor click → `wait_for` the textarea → `browse.fill` → verify length → click submit **all inside one `execute` script**, or the composer will be gone by the time you fill it.
 - `browse.fill` takes **`value`**, not `text` (using `text` errors with "give each field exactly one of value or checked").
 - Posting fires `POST https://assets-api.superannotate.com/api/v1/annotations/uploaditems` (multipart) plus Mixpanel telemetry; the comment then appears in the right panel as `[data-qa-id="comment-message"]`.
-- To read comments back: `[data-qa-id="editor-comments-panel"]` → `.comment-message` elements. The panel may be `collapsed`; expand it with `[data-qa-id="right-panel-toggle"]` (the class on the sn-icon is `collapse-toggle-icon collapsed`).
+- To read comments back: `[data-qa-id="editor-comments-panel"]` → `.comment-message` elements. The panel may be `collapsed`; expand it with `[data-qa-id="right-panel-toggle"]` (the class on the sn-icon is `collapse-toggle-icon collapsed`). On an item that already has a thread the panel shows only the **root** message plus a `span.comment-replies-count`; the replies themselves are not in the panel text. A **real mouse click on `.comment-container`** opens the `.comment-context-menu-container` overlay whose `innerText` holds the full reply chain — read replies from there, and use its plain `sa-editor-textarea textarea` as the composer. The reply counter increments on success (00031: 5 → 6) and survives a reload, which is the quick positive check.
 
 Related: [[vega-task34-atr-repair]], [[vega-task35-rework]], [[vega-00031-atr-repair]], [[vega-pilot-handoff-for-agents]].
