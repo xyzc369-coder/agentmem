@@ -1,6 +1,6 @@
 ---
 name: vega-c-drive-disk-audit-2026-12-05
-description: "C: drive reclaim audit (2026-12-05): C: was at 7% free (12.4/177.9 GB). Tiered reclaim plan - Tier A safe caches 22.6 GB, Tier B uninstalls 26.8 GB, Tier C personal data 16.6 GB; ATR recordings 11.9 GB protected. Report + dry-run-verified cleanup script."
+description: "C: drive reclaim audit + executed cleanup (2026-12-05): C: was at 7% free (11.9/177.9 GB) -> now 27.5 GB free (15.5%) after a 15.6 GB accounts+SuperAnnotate cleanup with zero ATR recordings lost (removed byte-identical nested mirror copies + stale browser profiles, cache-only purge, live logins preserved). Tiered remaining plan - Tier A 22.6 GB, Tier B 26.8 GB, Tier C 16.6 GB; ATR recordings protected."
 metadata:
   type: project
 ---
@@ -9,7 +9,35 @@ C: (177.9 GB, single NVMe) dropped to **7% free / 12.4 GB** on 2026-12-05. D: (2
 `C:\Users\xyzc\Documents\rest\disk-cleanup\C-drive-reclaim-report-2026-12-05.html` (house dark-card HTML) plus
 `TierA-safe-cleanup.ps1` (dry-run by default, `-Apply` / `-Apply -Admin` / `-IncludeTemp`).
 
-## The numbers
+## Cleanup executed 2026-12-05 (accounts + SuperAnnotate, at Dusan's request — "I want to record")
+
+C: went **11.87 GB → 27.51 GB free (7.0% → 15.5%), +15.64 GB reclaimed**, with **zero ATR recordings lost**.
+Staged, verified, logged to `Documents\rest\disk-cleanup\stage1-accounts.log`, `stage2-atr.log`, `stage3-caches.log`.
+
+| Stage | Action | Freed |
+|---|---|---|
+| 1 | `C:\temp\chrome-profile-copy` + `chrome-debug` (1,725) · `Documents\Account_Cleanup_Backup_2026-12-04` (1,309) · `Archive_Personal_Backup\Chrome_Removed_Profiles` + `Edge_Default` (2,574) · `chrome-debug-profile` + `ChromeDebug` + `AppData\Local\ChromeDevSession` (3,332) | 8,939 MB |
+| 2 | **ATR nested mirror copies**: removed `<recording-id>\<recording-id>\` inside 34 of 41 recordings — every pair **byte-identical by SHA-256** (incl. the 2,167,205,373-byte `2f3f8961` segment pair, hashes `E18AE6F7…E370E` both sides) | 4,620 MB |
+| 3 | cache-only purge: Chrome Profile 1 (1,317) + Profile 11 (635) + Edge (19) + ATR Electron caches (249) | 2,222 MB |
+
+**Verification:** all 41 recordings kept `task.json` + `events.jsonl` (0 incomplete); `/api/recordings` still returns
+`not_uploaded_recordings: 41` + `uploaded_recordings: 41`; `/api/fullvideo/<id>` still serves every live item
+(00031 `b5ede5a2` → 1 segment, 00034 `14cf46e4` → 2, 00035 `5e781cdd` → 3, 00047 `4918f95a` → 2, 00277 `603a2e6d` → 4, 00039 `f3769370` → 2).
+Chrome and the ATR recorder were closed for the cache purge and **relaunched** (Chrome on `--profile-directory="Profile 1"`).
+
+**Preserved on purpose:** every ATR recording (folder 11.46 → 6.56 GB), `runtime\logs\runtime.log` (25 MB evidence for the 00034/00035 objection),
+`Documents\rest\ATR-backups` + `ATR-repair-backups` + `v7_media`, the ATR app itself, and both live Chrome profiles with
+`Login Data` / `Network\Cookies` / `IndexedDB` / `Local Storage` / `Preferences` intact (re-checked after the purge).
+
+**Account-layout facts worth keeping:**
+- The live SuperAnnotate session is in `AppData\Local\Google\Chrome\User Data\Profile 1` (the running Chrome is launched with
+  `--profile-directory="Profile 1"`). `Profile 11` is a second live account (also has `app.superannotate.com` IndexedDB) — likely the mock
+  `xyzc369@gmail.com` account. **Never delete either.**
+- `C:\temp` sits at the drive root and is easy to miss in a `C:\Users\xyzc` scan — it held a 1.66 GB stale Chrome profile copy.
+- The ATR's nested `<rid>\<rid>\` mirror is a full duplicate of the recording root (same file names and sizes); the outer copy is the live one.
+  Removing the mirror frees 42% of the ATR folder with no content loss.
+
+## The numbers (audit, before the cleanup)
 
 - **Tier A — safe (caches, installers, stale build output): 18,432 MB without admin, 23,140 MB with admin (22.6 GB).**
   Chrome on-device AI model 4,072 · chrome-debug-profile 2,440 + ChromeDebug 562 + ChromeDevSession 330 · PCManager `WslClaw\ext4.vhdx` 2,911 (WSL distro `PCMClawUbuntu`) ·
