@@ -18,3 +18,11 @@ tailnet-only MagicDNS name `aura.tailceda8b.ts.net`).
 - `2026-12-06T09:32:31.756Z` **apiKeyExpired** — `Webhook key`
 - `2026-12-06T13:38:59.485Z` **nodeKeyExpiringInOneDay** — `ASUSMadre`
 - `2026-12-06T13:38:59.666Z` **nodeKeyExpiringInOneDay** — `dusan-IdeaPad-Slim-5-15ARP10`
+- `2026-12-06T15:34:01.68904263Z` **nodeKeyExpiryUpdated** — `redmi-note-12-pro.tailceda8b.ts.net`
+- `2026-12-06T15:34:01.689272404Z` **nodeLogin** — `redmi-note-12-pro.tailceda8b.ts.net`
+- `2026-12-06T15:34:01.689574621Z` **nodeRoutesUpdated** — `redmi-note-12-pro.tailceda8b.ts.net`
+- `2026-12-06T15:34:33.979973754Z` **nodeNeedsApproval** — `redmi-note-12-pro.tailceda8b.ts.net`
+- `2026-12-06T15:34:40.837887894Z` **nodeNeedsApproval** — `asusmadre-1.tailceda8b.ts.net`
+- `2026-12-06T15:34:46.165492755Z` **nodeNeedsApproval** — `aura.tailceda8b.ts.net`
+- `2026-12-06T15:43:03.533609285Z` **nodeDeleted** — `aura-1.tailceda8b.ts.net`
+- `2026-12-06T15:43:07.15778802Z` **nodeDeleted** — `dusan-ideapad-slim-5-15arp10.tailceda8b.ts.net`
