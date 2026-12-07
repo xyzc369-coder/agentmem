@@ -26,3 +26,4 @@ tailnet-only MagicDNS name `aura.tailceda8b.ts.net`).
 - `2026-12-06T15:34:46.165492755Z` **nodeNeedsApproval** — `aura.tailceda8b.ts.net`
 - `2026-12-06T15:43:03.533609285Z` **nodeDeleted** — `aura-1.tailceda8b.ts.net`
 - `2026-12-06T15:43:07.15778802Z` **nodeDeleted** — `dusan-ideapad-slim-5-15arp10.tailceda8b.ts.net`
+- `2026-12-07T00:00:47.481Z` **nodeKeyExpiringInOneDay** — `ASUSMadre`
